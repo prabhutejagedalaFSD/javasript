@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grade calculator</title>
+</head>
+
+<body>
+    <h1>Grade Calculator</h1> <br>
+    <div class="container">
+
+        <div id="leftbox">
+            <h1>RESULTS</h1>
+            <div id="pgtbox">
+                <h2>percentage:<span class="per"></span></h2>
+                <h2>grade:<span class="gra"></grade-span></h2>
+                <h2>total Marks:<span class="to"></span></h2>
+                <div class="showresults">
+                    <h2></h2>
+                </div>
+
+            </div>
+        </div>
+        <div id="mainbox">
+            <div id="contentbox">
+                <input type="number" id="telugu" placeholder=" enter your telugu marks" required>
+                <input type="number" id="english" placeholder="enter your english marks" required>
+                <input type="number" id="maths" placeholder=" enter your maths marks" required>
+                <input type="number" id="science" placeholder="enter your science marks" required>
+                <input type="number" id="social" placeholder=" enter your social marks" required>
+                <button type="button" onclick="showresults()">show results</button>
+            </div>
+        </div>
+
+    </div>
+    <script src="main.js"> </script>
+</body>
+
+</html>
